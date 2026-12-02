@@ -7,9 +7,9 @@ vector<int>plusOne(vector<int >&arr){
     int carry = 1;
 
     for (int i = n-1 ; i >= 0 ; i--){
-        int sum= arr[i]+carry;
-        result.push_back(sum%10);
-        carry = sum/10;        
+        arr[i] = arr[i]+carry;
+        result.push_back(arr[i]%10);
+        carry = arr[i]/10;        
 
     }
     if (carry==1){
