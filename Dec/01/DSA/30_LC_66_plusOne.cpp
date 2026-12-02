@@ -12,7 +12,7 @@ vector<int>plusOne(vector<int >&arr){
         carry = arr[i]/10;        
 
     }
-    if (carry==1){
+    if (carry>0){
         result.push_back(carry);
     }
 
