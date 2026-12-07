@@ -7,9 +7,8 @@
 using namespace std;
 
 double powe(double num , int power){
-
-    if (power <0){
-        num = 1.0/ num;
+    int pow = power;
+    if (power <0){  
         power = -power;
     }
     double result = 1.0;
@@ -18,6 +17,10 @@ double powe(double num , int power){
                 result =  result*num;
             }
             num = num *num;
+    }
+
+    if (pow<0){
+        result = 1/result;
     }
     return result;
 }
